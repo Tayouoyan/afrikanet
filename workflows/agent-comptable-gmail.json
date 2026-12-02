@@ -1,0 +1,11 @@
+{
+  "_note": "Exporte depuis n8n : menu ⋮ → Export → remplace ce fichier",
+  "name": "Agent Comptable Gmail",
+  "nodes": [
+    "Gmail Trigger",
+    "OpenAI/Groq",
+    "Code Node",
+    "Google Sheets"
+  ],
+  "export_instructions": "Dans n8n : menu ⋮ → Export → télécharger → remplacer ce fichier"
+}
