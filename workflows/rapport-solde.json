@@ -1,0 +1,10 @@
+{
+  "_note": "Exporte depuis n8n : menu ⋮ → Export → remplace ce fichier",
+  "name": "Rapport Solde",
+  "nodes": [
+    "Manual Trigger",
+    "Google Sheets (lire)",
+    "Code Node (calcul)"
+  ],
+  "export_instructions": "Dans n8n : menu ⋮ → Export → télécharger → remplacer ce fichier"
+}
